@@ -18,7 +18,7 @@ public class SubAppContextBeanStoreNodeProvider implements Provider<Optional<Nod
 
     @Override
     public Optional<Node> get() {
-        return getValueContext().flatMap(ValueContext::getSingle);
+        return getValueContext().flatMap(ValueContext::getSingle).filter(Node.class::isInstance);
     }
 
     protected Optional<ValueContext<Node>> getValueContext() {
