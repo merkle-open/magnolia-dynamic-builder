@@ -16,6 +16,10 @@ public class DeactivateAppActionDefinition implements AppActionDefinition {
 		final JcrCommandActionDefinition definition = new JcrCommandActionDefinition();
 		definition.setName("deactivate");
 		definition.setLabel("actions.deactivate");
+		definition.setDescription("actions.deactivate");
+		definition.setSuccessMessage("actions.deactivate.successMessage");
+		definition.setErrorMessage("actions.deactivate.errorMessage");
+		definition.setFailureMessage("actions.deactivate.failureMessage");
 		definition.setIcon(MagnoliaIcons.UNPUBLISH.getCssClass());
 		definition.setCommand("unpublish");
 		definition.setAvailability(new AvailabilityDefinitionBuilder()

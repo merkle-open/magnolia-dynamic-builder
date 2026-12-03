@@ -16,6 +16,10 @@ public class DeleteAppActionDefinition implements AppActionDefinition {
 		final JcrCommandActionDefinition definition = new JcrCommandActionDefinition();
 		definition.setName("delete");
 		definition.setLabel("actions.delete");
+		definition.setDescription("actions.delete");
+		definition.setSuccessMessage("actions.delete.successMessage");
+		definition.setErrorMessage("actions.delete.errorMessage");
+		definition.setFailureMessage("actions.delete.failureMessage");
 		definition.setAsynchronous(true);
 		definition.setCommand("delete");
 		definition.setAvailability(new AvailabilityDefinitionBuilder()

@@ -18,6 +18,10 @@ public class WorkflowDeactivateAppActionDefinition implements AppActionDefinitio
         definition.setDialogId("workflow-pages:unPublish");
         definition.setIcon(MagnoliaIcons.UNPUBLISH.getCssClass());
         definition.setLabel("actions.deactivate");
+        definition.setDescription("actions.deactivate");
+        definition.setSuccessMessage("actions.deactivate.successMessage");
+        definition.setErrorMessage("actions.deactivate.errorMessage");
+        definition.setFailureMessage("actions.deactivate.failureMessage");
         definition.setAvailability(new AvailabilityDefinitionBuilder()
                 .access("editor", "publisher")
                 .writePermissionRequired(true)

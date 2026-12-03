@@ -17,6 +17,10 @@ public class WorkflowActivateDeletionAppActionDefinition implements AppActionDef
         definition.setDialogId("workflow-pages:publishDeletion");
         definition.setIcon(MagnoliaIcons.PUBLISH.getCssClass());
         definition.setLabel("actions.activateDeleted");
+        definition.setDescription("actions.activateDeleted");
+        definition.setSuccessMessage("actions.activateDeleted.successMessage");
+        definition.setErrorMessage("actions.activateDeleted.errorMessage");
+        definition.setFailureMessage("actions.activateDeleted.failureMessage");
         definition.setAvailability(new AvailabilityDefinitionBuilder()
                 .access("editor", "publisher")
                 .writePermissionRequired(true)

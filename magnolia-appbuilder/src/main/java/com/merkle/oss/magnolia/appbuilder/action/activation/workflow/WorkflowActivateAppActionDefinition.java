@@ -18,6 +18,10 @@ public class WorkflowActivateAppActionDefinition implements AppActionDefinition 
         definition.setDialogId("workflow-pages:publish");
         definition.setIcon(MagnoliaIcons.PUBLISH.getCssClass());
         definition.setLabel("actions.activate");
+        definition.setDescription("actions.activate");
+        definition.setSuccessMessage("actions.activate.successMessage");
+        definition.setErrorMessage("actions.activate.errorMessage");
+        definition.setFailureMessage("actions.activate.failureMessage");
         definition.setAvailability(new AvailabilityDefinitionBuilder()
                 .access("editor", "publisher")
                 .writePermissionRequired(true)

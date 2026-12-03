@@ -16,6 +16,10 @@ public class ActivateAppActionDefinition implements AppActionDefinition {
 		final JcrCommandActionDefinition definition = new JcrCommandActionDefinition();
 		definition.setName("activate");
 		definition.setLabel("actions.activate");
+		definition.setDescription("actions.activate");
+		definition.setSuccessMessage("actions.activate.successMessage");
+		definition.setErrorMessage("actions.activate.errorMessage");
+		definition.setFailureMessage("actions.activate.failureMessage");
 		definition.setIcon(MagnoliaIcons.PUBLISH.getCssClass());
 		definition.setCommand("publish");
 		definition.setAvailability(new AvailabilityDefinitionBuilder()

@@ -15,6 +15,10 @@ public class ActivateDeletionAppActionDefinition implements AppActionDefinition 
 		final JcrCommandActionDefinition definition = new JcrCommandActionDefinition();
 		definition.setName("activateDeletion");
 		definition.setLabel("actions.activateDeleted");
+		definition.setDescription("actions.activateDeleted");
+		definition.setSuccessMessage("actions.activateDeleted.successMessage");
+		definition.setErrorMessage("actions.activateDeleted.errorMessage");
+		definition.setFailureMessage("actions.activateDeleted.failureMessage");
 		definition.setIcon(MagnoliaIcons.PUBLISH.getCssClass());
 		definition.setCommand("publish");
 		definition.setAvailability(new AvailabilityDefinitionBuilder()

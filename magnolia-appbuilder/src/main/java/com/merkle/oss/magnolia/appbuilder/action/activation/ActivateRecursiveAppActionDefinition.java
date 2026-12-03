@@ -18,6 +18,10 @@ public class ActivateRecursiveAppActionDefinition implements AppActionDefinition
 		final JcrCommandActionDefinition definition = new JcrCommandActionDefinition();
 		definition.setName("activateRecursive");
 		definition.setLabel("actions.activateRecursive");
+		definition.setDescription("actions.activateRecursive");
+		definition.setSuccessMessage("actions.activateRecursive.successMessage");
+		definition.setErrorMessage("actions.activateRecursive.errorMessage");
+		definition.setFailureMessage("actions.activateRecursive.failureMessage");
 		definition.setIcon(MagnoliaIcons.PUBLISH_INCL_SUB.getCssClass());
 		definition.setCommand("publish");
 		definition.setParams(Map.of("recursive", true));

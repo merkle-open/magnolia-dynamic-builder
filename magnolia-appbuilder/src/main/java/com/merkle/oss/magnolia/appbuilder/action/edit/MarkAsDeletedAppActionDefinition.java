@@ -16,7 +16,10 @@ public class MarkAsDeletedAppActionDefinition implements AppActionDefinition {
 		final MarkAsDeletedCommandActionDefinition definition = new MarkAsDeletedCommandActionDefinition();
 		definition.setName("delete");
 		definition.setLabel("actions.delete");
-		definition.setCommand("markAsDeleted");
+		definition.setDescription("actions.markDeleted.description");
+		definition.setSuccessMessage("actions.markDeleted.successMessage");
+		definition.setErrorMessage("actions.markDeleted.errorMessage");
+		definition.setFailureMessage("actions.markDeleted.failureMessage");
 		definition.setAvailability(new AvailabilityDefinitionBuilder()
 				.rule(new JcrIsNotDeletedRuleDefinition())
 				.rule(new PermissionRequiredRuleDefinition(Permission.REMOVE))

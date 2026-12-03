@@ -26,6 +26,10 @@ public class DeleteSharedWorkspaceAppActionDefinition implements AppActionDefini
 		final DeleteAction.Definition definition = new DeleteAction.Definition();
 		definition.setName(deleteAction.getName());
 		definition.setLabel(deleteAction.getLabel());
+		definition.setDescription(deleteAction.getDescription());
+		definition.setSuccessMessage(deleteAction.getSuccessMessage());
+		definition.setErrorMessage(deleteAction.getErrorMessage());
+		definition.setFailureMessage(deleteAction.getFailureMessage());
 		definition.setAvailability(deleteAction.getAvailability());
 		return definition;
 	}

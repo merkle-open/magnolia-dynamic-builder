@@ -18,6 +18,10 @@ public class WorkflowActivateRecursiveAppActionDefinition implements AppActionDe
         definition.setDialogId("workflow-pages:publishRecursive");
         definition.setIcon(MagnoliaIcons.PUBLISH_INCL_SUB.getCssClass());
         definition.setLabel("actions.activateRecursive");
+        definition.setDescription("actions.activateRecursive");
+        definition.setSuccessMessage("actions.activateRecursive.successMessage");
+        definition.setErrorMessage("actions.activateRecursive.errorMessage");
+        definition.setFailureMessage("actions.activateRecursive.failureMessage");
         definition.setAvailability(new AvailabilityDefinitionBuilder()
                 .access("editor", "publisher")
                 .writePermissionRequired(true)
