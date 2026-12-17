@@ -57,10 +57,7 @@ public class CommitDetailSubAppAction extends CommitAction<Node> {
         if (validateForm()) {
             final ExtendedDetailLocation location = ExtendedDetailLocation.wrap(locationController.getWhere());
             if (Objects.equals(location.getViewType(), ContentDetailSubApp.VIEW_TYPE_ADD)) {
-                final CreateNodeAction.Definition createNodeActionDefinition = new CreateNodeAction.Definition(
-                        location.getNodeType().orElseThrow(() -> new NullPointerException("nodeType not present!")),
-                        location.getNodeNameProviderClass().orElseThrow(() -> new NullPointerException("nodeNameProviderClass not present!"))
-                );
+                final CreateNodeAction.Definition createNodeActionDefinition = getCreateNodeActionDefinition(location);
                 componentProvider.newInstance(createNodeActionDefinition.getImplementationClass(), createNodeActionDefinition).execute();
             } else {
                 super.execute();
@@ -75,6 +72,13 @@ public class CommitDetailSubAppAction extends CommitAction<Node> {
                 ));
             }
         }
+    }
+
+    protected CreateNodeAction.Definition getCreateNodeActionDefinition(final ExtendedDetailLocation location) {
+        return new CreateNodeAction.Definition(
+                location.getNodeType().orElseThrow(() -> new NullPointerException("nodeType not present!")),
+                location.getNodeNameProviderClass().orElseThrow(() -> new NullPointerException("nodeNameProviderClass not present!"))
+        );
     }
 
     public static class Definition extends SaveDetailSubAppActionDefinition {
